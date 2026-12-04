@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>FPS Arena</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#000;touch-action:none;user-select:none;-webkit-user-select:none;font-family:system-ui,sans-serif;color:#fff}
+canvas{display:block}
+#ch{position:fixed;left:50%;top:50%;--g:6px;pointer-events:none}
+#ch i{position:absolute;background:#2f2;box-shadow:0 0 2px #000}
+#ch .h{width:10px;height:2px;top:-1px}#ch .v{width:2px;height:10px;left:-1px}
+#hm{position:fixed;left:50%;top:50%;width:20px;height:20px;margin:-12px;border:2px solid #f33;transform:rotate(45deg);opacity:0;pointer-events:none}
+#dv{position:fixed;inset:0;background:radial-gradient(transparent 40%,#f00);opacity:0;pointer-events:none}
+.t{position:fixed;font-weight:700;text-shadow:0 0 4px #000;pointer-events:none}
+#hp{left:3%;bottom:4%;font-size:30px}#am{left:50%;bottom:4%;transform:translateX(-50%);font-size:28px;text-align:center}#am small{display:block;font-size:13px;opacity:.8}
+#kd{right:3%;top:3%;font-size:18px}
+.b{position:fixed;border-radius:50%;background:#fff3;border:2px solid #fff6;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700}
+#bf{right:4%;bottom:14%;width:92px;height:92px;background:#f444}
+#bj{right:20%;bottom:6%;width:62px;height:62px}#br{right:4%;bottom:52%;width:58px;height:58px}#bs{right:15%;bottom:42%;width:58px;height:58px}
+#menu,#dead{position:fixed;inset:0;background:#000b;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font-size:34px;font-weight:800}
+#dead{display:none;background:#400a;pointer-events:none}
+#play{font-size:22px;padding:14px 40px;border:0;border-radius:10px;background:#e33;color:#fff;font-weight:700}
+</style></head><body>
+<div id="ch"><i class="h" style="left:calc(-10px - var(--g))"></i><i class="h" style="left:var(--g)"></i><i class="v" style="top:calc(-10px - var(--g))"></i><i class="v" style="top:var(--g)"></i></div>
+<div id="hm"></div><div id="dv"></div>
+<div class="t" id="hp">100</div><div class="t" id="am"></div><div class="t" id="kd"></div>
+<div class="b" id="bf" data-a="fire">ATEŞ</div><div class="b" id="bj" data-a="jump">ZIPLA</div><div class="b" id="br" data-a="reload">ŞARJÖR</div><div class="b" id="bs" data-a="swap">SİLAH</div>
+<div id="dead">ÖLDÜN</div>
+<div id="menu"><div>FPS ARENA</div><div style="font-size:14px;font-weight:400">Sol: hareket · Sağ: bakış · PC: WASD/Fare/R/Q/1-4</div><button id="play">OYNA</button></div>
+<script type="module" src="/src/main.js"></script></body></html>
