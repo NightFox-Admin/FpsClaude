@@ -15,7 +15,7 @@ jobs:
         run: |
           sed -i 's/<activity/<activity android:screenOrientation="sensorLandscape"/' android/app/src/main/AndroidManifest.xml
           sed -i 's#<item name="android:background">@null</item>#&<item name="android:windowFullscreen">true</item>#' android/app/src/main/res/values/styles.xml
-          if [ -f assets/icon.png ]; then for d in android/app/src/main/res/mipmap-*; do for n in ic_launcher ic_launcher_round ic_launcher_foreground; do cp assets/icon.png $d/$n.png; done; done; fi
+          if [ -f assets/icon.png ]; then for d in android/app/src/main/res/mipmap-*dpi; do for n in ic_launcher ic_launcher_round ic_launcher_foreground; do cp assets/icon.png $d/$n.png; done; done; fi
       - run: npx cap sync android
       - run: cd android && chmod +x gradlew && ./gradlew assembleDebug
       - uses: actions/upload-artifact@v4
