@@ -1,6 +1,5 @@
-# FPS Arena
-1. Bu klasörü GitHub reposuna yükle (main branch).
-2. Actions sekmesi > "Build APK" otomatik çalışır (yoksa Run workflow).
-3. Bitince Artifacts > FPS-Arena-APK indir, kur.
-Kontroller: sol yarı joystick, sağ yarı bakış, butonlar: ateş/zıpla/şarjör/silah. PC: WASD, fare, R, Q, 1-4, boşluk.
-Kendi .glb modellerini kullanmak için three'nin GLTFLoader'ı ile src/main.js içindeki mk() ve bot() yerine yükle.
+# Moto Rider (Traffic Rider × Real Moto)
+1. GitHub'da yeni repo aç, bu klasörün içeriğini yükle (gizli `.github` klasörü dahil!).
+2. Actions sekmesi → "Build APK" otomatik çalışır (~5 dk).
+3. Bitince Artifacts → MotoRider-APK → app-debug.apk'yı indir ve telefona kur.
+Tarayıcıda test: www/index.html dosyasını aç (←/→, ↓ fren, Boşluk NOS).
